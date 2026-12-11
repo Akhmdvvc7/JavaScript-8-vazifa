@@ -124,14 +124,7 @@
 // 31.Oddiy matematik amallar ketma-ketligi string ko’rinishida
 // funksiyaga argument sifatida beriladi. Ushbu funksiya matematik ifodani bajarib natijani qaytarsin.
 
-// function calc(str) {
-//   return eval(str);
-// }
 
-// console.log(calc("23+4"));
-// console.log(calc("45-15"));
-// console.log(calc("13+2-5*2"));
-// console.log(calc("49/7*2-3"));
 
 // 32.Shunday funksiya yasangki, unda 2ta butun son argument
 // qilib beriladi. Agar ushbu sonlardan birontasi 10ga teng bo’lsa
